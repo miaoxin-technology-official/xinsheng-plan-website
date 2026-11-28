@@ -1054,6 +1054,53 @@ a {
   font-weight: 600;
 }
 
+/* 404 */
+.nf {
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - 61px);
+  min-height: calc(100svh - 61px);
+  padding: clamp(40px, 6vw, 80px) 0;
+  background: var(--lav);
+}
+
+.nf-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(20px, 5vw, 64px);
+  align-items: center;
+}
+
+.nf-code {
+  margin: 0;
+  font-family: "LXGW ZhenKai", "LXGW WenKai", serif;
+  font-size: clamp(120px, 18vw, 240px);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: #e1d7f5;
+}
+
+.nf-title {
+  margin: 12px 0 0;
+  font-family: var(--display);
+  font-size: clamp(28px, 3.8vw, 42px);
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--violet);
+}
+
+.nf-text {
+  margin: 14px 0 0;
+  max-width: 30em;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.nf .actions {
+  margin-top: 28px;
+}
+
 /* --------------------------------------------------------------------------
    页脚
    -------------------------------------------------------------------------- */
@@ -1133,6 +1180,15 @@ a {
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .nf-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .nf-code {
+    font-size: clamp(96px, 26vw, 150px);
   }
 
   .hero-art {
