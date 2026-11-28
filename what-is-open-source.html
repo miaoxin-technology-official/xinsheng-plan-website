@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  @font-face {
+  font-family: octicons-link;
+  src: url(data:font/woff;charset=utf-8;base64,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) format('woff');
+}
+
+.markdown-body .octicon {
+  display: inline-block;
+  fill: currentColor;
+  vertical-align: text-bottom;
+}
+
+.markdown-body .anchor {
+  float: left;
+  line-height: 1;
+  margin-left: -20px;
+  padding-right: 4px;
+}
+
+.markdown-body .anchor:focus {
+  outline: none;
+}
+
+.markdown-body h1 .octicon-link,
+.markdown-body h2 .octicon-link,
+.markdown-body h3 .octicon-link,
+.markdown-body h4 .octicon-link,
+.markdown-body h5 .octicon-link,
+.markdown-body h6 .octicon-link {
+  color: #1b1f23;
+  vertical-align: middle;
+  visibility: hidden;
+}
+
+.markdown-body h1:hover .anchor,
+.markdown-body h2:hover .anchor,
+.markdown-body h3:hover .anchor,
+.markdown-body h4:hover .anchor,
+.markdown-body h5:hover .anchor,
+.markdown-body h6:hover .anchor {
+  text-decoration: none;
+}
+
+.markdown-body h1:hover .anchor .octicon-link,
+.markdown-body h2:hover .anchor .octicon-link,
+.markdown-body h3:hover .anchor .octicon-link,
+.markdown-body h4:hover .anchor .octicon-link,
+.markdown-body h5:hover .anchor .octicon-link,
+.markdown-body h6:hover .anchor .octicon-link {
+  visibility: visible;
+}
+
+.markdown-body {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  color: #24292e;
+  line-height: 1.5;
+  font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.markdown-body .pl-c {
+  color: #6a737d;
+}
+
+.markdown-body .pl-c1,
+.markdown-body .pl-s .pl-v {
+  color: #005cc5;
+}
+
+.markdown-body .pl-e,
+.markdown-body .pl-en {
+  color: #6f42c1;
+}
+
+.markdown-body .pl-s .pl-s1,
+.markdown-body .pl-smi {
+  color: #24292e;
+}
+
+.markdown-body .pl-ent {
+  color: #22863a;
+}
+
+.markdown-body .pl-k {
+  color: #d73a49;
+}
+
+.markdown-body .pl-pds,
+.markdown-body .pl-s,
+.markdown-body .pl-s .pl-pse .pl-s1,
+.markdown-body .pl-sr,
+.markdown-body .pl-sr .pl-cce,
+.markdown-body .pl-sr .pl-sra,
+.markdown-body .pl-sr .pl-sre {
+  color: #032f62;
+}
+
+.markdown-body .pl-smw,
+.markdown-body .pl-v {
+  color: #e36209;
+}
+
+.markdown-body .pl-bu {
+  color: #b31d28;
+}
+
+.markdown-body .pl-ii {
+  background-color: #b31d28;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2 {
+  background-color: #d73a49;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2:before {
+  content: "^M";
+}
+
+.markdown-body .pl-sr .pl-cce {
+  color: #22863a;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ml {
+  color: #735c0f;
+}
+
+.markdown-body .pl-mh,
+.markdown-body .pl-mh .pl-en,
+.markdown-body .pl-ms {
+  color: #005cc5;
+  font-weight: 700;
+}
+
+.markdown-body .pl-mi {
+  color: #24292e;
+  font-style: italic;
+}
+
+.markdown-body .pl-mb {
+  color: #24292e;
+  font-weight: 700;
+}
+
+.markdown-body .pl-md {
+  background-color: #ffeef0;
+  color: #b31d28;
+}
+
+.markdown-body .pl-mi1 {
+  background-color: #f0fff4;
+  color: #22863a;
+}
+
+.markdown-body .pl-mc {
+  background-color: #ffebda;
+  color: #e36209;
+}
+
+.markdown-body .pl-mi2 {
+  background-color: #005cc5;
+  color: #f6f8fa;
+}
+
+.markdown-body .pl-mdr {
+  color: #6f42c1;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ba {
+  color: #586069;
+}
+
+.markdown-body .pl-sg {
+  color: #959da5;
+}
+
+.markdown-body .pl-corl {
+  color: #032f62;
+  text-decoration: underline;
+}
+
+.markdown-body details {
+  display: block;
+}
+
+.markdown-body summary {
+  display: list-item;
+}
+
+.markdown-body a {
+  background-color: transparent;
+}
+
+.markdown-body a:active,
+.markdown-body a:hover {
+  outline-width: 0;
+}
+
+.markdown-body strong {
+  font-weight: inherit;
+  font-weight: bolder;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+  margin: .67em 0;
+}
+
+.markdown-body img {
+  border-style: none;
+}
+
+.markdown-body code,
+.markdown-body kbd,
+.markdown-body pre {
+  font-family: monospace,monospace;
+  font-size: 1em;
+}
+
+.markdown-body hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+.markdown-body input {
+  font: inherit;
+  margin: 0;
+}
+
+.markdown-body input {
+  overflow: visible;
+}
+
+.markdown-body [type=checkbox] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.markdown-body * {
+  box-sizing: border-box;
+}
+
+.markdown-body input {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.markdown-body a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+}
+
+.markdown-body hr {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #dfe2e5;
+  height: 0;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.markdown-body hr:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body hr:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.markdown-body td,
+.markdown-body th {
+  padding: 0;
+}
+
+.markdown-body details summary {
+  cursor: pointer;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body h1 {
+  font-size: 32px;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  font-weight: 600;
+}
+
+.markdown-body h2 {
+  font-size: 24px;
+}
+
+.markdown-body h3 {
+  font-size: 20px;
+}
+
+.markdown-body h3,
+.markdown-body h4 {
+  font-weight: 600;
+}
+
+.markdown-body h4 {
+  font-size: 16px;
+}
+
+.markdown-body h5 {
+  font-size: 14px;
+}
+
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+}
+
+.markdown-body h6 {
+  font-size: 12px;
+}
+
+.markdown-body p {
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.markdown-body blockquote {
+  margin: 0;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+.markdown-body ol ol,
+.markdown-body ul ol {
+  list-style-type: lower-roman;
+}
+
+.markdown-body ol ol ol,
+.markdown-body ol ul ol,
+.markdown-body ul ol ol,
+.markdown-body ul ul ol {
+  list-style-type: lower-alpha;
+}
+
+.markdown-body dd {
+  margin-left: 0;
+}
+
+.markdown-body code,
+.markdown-body pre {
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+}
+
+.markdown-body pre {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body input::-webkit-inner-spin-button,
+.markdown-body input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+.markdown-body .border {
+  border: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .border-0 {
+  border: 0!important;
+}
+
+.markdown-body .border-bottom {
+  border-bottom: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .rounded-1 {
+  border-radius: 3px!important;
+}
+
+.markdown-body .bg-white {
+  background-color: #fff!important;
+}
+
+.markdown-body .bg-gray-light {
+  background-color: #fafbfc!important;
+}
+
+.markdown-body .text-gray-light {
+  color: #6a737d!important;
+}
+
+.markdown-body .mb-0 {
+  margin-bottom: 0!important;
+}
+
+.markdown-body .my-2 {
+  margin-bottom: 8px!important;
+  margin-top: 8px!important;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .py-0 {
+  padding-bottom: 0!important;
+  padding-top: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .py-2 {
+  padding-bottom: 8px!important;
+  padding-top: 8px!important;
+}
+
+.markdown-body .pl-3,
+.markdown-body .px-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .px-3 {
+  padding-right: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .f6 {
+  font-size: 12px!important;
+}
+
+.markdown-body .lh-condensed {
+  line-height: 1.25!important;
+}
+
+.markdown-body .text-bold {
+  font-weight: 600!important;
+}
+
+.markdown-body:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body>:first-child {
+  margin-top: 0!important;
+}
+
+.markdown-body>:last-child {
+  margin-bottom: 0!important;
+}
+
+.markdown-body a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.markdown-body blockquote,
+.markdown-body dl,
+.markdown-body ol,
+.markdown-body p,
+.markdown-body pre,
+.markdown-body table,
+.markdown-body ul {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.markdown-body hr {
+  background-color: #e1e4e8;
+  border: 0;
+  height: .25em;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.markdown-body blockquote {
+  border-left: .25em solid #dfe2e5;
+  color: #6a737d;
+  padding: 0 1em;
+}
+
+.markdown-body blockquote>:first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote>:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #c6cbd1;
+  border-bottom-color: #959da5;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #959da5;
+  color: #444d56;
+  display: inline-block;
+  font-size: 11px;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  margin-top: 24px;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: .3em;
+}
+
+.markdown-body h2 {
+  font-size: 1.5em;
+}
+
+.markdown-body h3 {
+  font-size: 1.25em;
+}
+
+.markdown-body h4 {
+  font-size: 1em;
+}
+
+.markdown-body h5 {
+  font-size: .875em;
+}
+
+.markdown-body h6 {
+  color: #6a737d;
+  font-size: .85em;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  padding-left: 2em;
+}
+
+.markdown-body ol ol,
+.markdown-body ol ul,
+.markdown-body ul ol,
+.markdown-body ul ul {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body li {
+  word-wrap: break-all;
+}
+
+.markdown-body li>p {
+  margin-top: 16px;
+}
+
+.markdown-body li+li {
+  margin-top: .25em;
+}
+
+.markdown-body dl {
+  padding: 0;
+}
+
+.markdown-body dl dt {
+  font-size: 1em;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.markdown-body dl dd {
+  margin-bottom: 16px;
+  padding: 0 16px;
+}
+
+.markdown-body table {
+  display: block;
+  overflow: auto;
+  width: 100%;
+}
+
+.markdown-body table th {
+  font-weight: 600;
+}
+
+.markdown-body table td,
+.markdown-body table th {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+}
+
+.markdown-body table tr {
+  background-color: #fff;
+  border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background-color: #f6f8fa;
+}
+
+.markdown-body img {
+  background-color: #fff;
+  box-sizing: content-box;
+  max-width: 100%;
+}
+
+.markdown-body img[align=right] {
+  padding-left: 20px;
+}
+
+.markdown-body img[align=left] {
+  padding-right: 20px;
+}
+
+.markdown-body code {
+  background-color: rgba(27,31,35,.05);
+  border-radius: 3px;
+  font-size: 85%;
+  margin: 0;
+  padding: .2em .4em;
+}
+
+.markdown-body pre {
+  word-wrap: normal;
+}
+
+.markdown-body pre>code {
+  background: transparent;
+  border: 0;
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+  white-space: pre;
+  word-break: normal;
+}
+
+.markdown-body .highlight {
+  margin-bottom: 16px;
+}
+
+.markdown-body .highlight pre {
+  margin-bottom: 0;
+  word-break: normal;
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  background-color: #f6f8fa;
+  border-radius: 3px;
+  font-size: 85%;
+  line-height: 1.45;
+  overflow: auto;
+  padding: 16px;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  border: 0;
+  display: inline;
+  line-height: inherit;
+  margin: 0;
+  max-width: auto;
+  overflow: visible;
+  padding: 0;
+  word-wrap: normal;
+}
+
+.markdown-body .commit-tease-sha {
+  color: #444d56;
+  display: inline-block;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 90%;
+}
+
+.markdown-body .blob-wrapper {
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown-body .blob-wrapper-embedded {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.markdown-body .blob-num {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  color: rgba(27,31,35,.3);
+  cursor: pointer;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  line-height: 20px;
+  min-width: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: right;
+  user-select: none;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.markdown-body .blob-num:hover {
+  color: rgba(27,31,35,.6);
+}
+
+.markdown-body .blob-num:before {
+  content: attr(data-line-number);
+}
+
+.markdown-body .blob-code {
+  line-height: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  vertical-align: top;
+}
+
+.markdown-body .blob-code-inner {
+  color: #24292e;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  overflow: visible;
+  white-space: pre;
+  word-wrap: normal;
+}
+
+.markdown-body .pl-token.active,
+.markdown-body .pl-token:hover {
+  background: #ffea7f;
+  cursor: pointer;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #d1d5da;
+  border-bottom-color: #c6cbd1;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #c6cbd1;
+  color: #444d56;
+  display: inline-block;
+  font: 11px SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body :checked+.radio-label {
+  border-color: #0366d6;
+  position: relative;
+  z-index: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="1"] {
+  -moz-tab-size: 1;
+  tab-size: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="2"] {
+  -moz-tab-size: 2;
+  tab-size: 2;
+}
+
+.markdown-body .tab-size[data-tab-size="3"] {
+  -moz-tab-size: 3;
+  tab-size: 3;
+}
+
+.markdown-body .tab-size[data-tab-size="4"] {
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+.markdown-body .tab-size[data-tab-size="5"] {
+  -moz-tab-size: 5;
+  tab-size: 5;
+}
+
+.markdown-body .tab-size[data-tab-size="6"] {
+  -moz-tab-size: 6;
+  tab-size: 6;
+}
+
+.markdown-body .tab-size[data-tab-size="7"] {
+  -moz-tab-size: 7;
+  tab-size: 7;
+}
+
+.markdown-body .tab-size[data-tab-size="8"] {
+  -moz-tab-size: 8;
+  tab-size: 8;
+}
+
+.markdown-body .tab-size[data-tab-size="9"] {
+  -moz-tab-size: 9;
+  tab-size: 9;
+}
+
+.markdown-body .tab-size[data-tab-size="10"] {
+  -moz-tab-size: 10;
+  tab-size: 10;
+}
+
+.markdown-body .tab-size[data-tab-size="11"] {
+  -moz-tab-size: 11;
+  tab-size: 11;
+}
+
+.markdown-body .tab-size[data-tab-size="12"] {
+  -moz-tab-size: 12;
+  tab-size: 12;
+}
+
+.markdown-body .task-list-item {
+  list-style-type: none;
+}
+
+.markdown-body .task-list-item+.task-list-item {
+  margin-top: 3px;
+}
+
+.markdown-body .task-list-item input {
+  margin: 0 .2em .25em -1.6em;
+  vertical-align: middle;
+}
+
+.markdown-body hr {
+  border-bottom-color: #eee;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .pl-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .pl-7 {
+  padding-left: 48px!important;
+}
+
+.markdown-body .pl-8 {
+  padding-left: 64px!important;
+}
+
+.markdown-body .pl-9 {
+  padding-left: 80px!important;
+}
+
+.markdown-body .pl-10 {
+  padding-left: 96px!important;
+}
+
+.markdown-body .pl-11 {
+  padding-left: 112px!important;
+}
+
+.markdown-body .pl-12 {
+  padding-left: 128px!important;
+}
+
+  </style>
+  <style>
+  /**
+ * prism.js default theme for JavaScript, CSS and HTML
+ * Based on dabblet (http://dabblet.com)
+ * @author Lea Verou
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+	color: black;
+	background: none;
+	text-shadow: 0 1px white;
+	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+	font-size: 1em;
+	text-align: left;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	word-wrap: normal;
+	line-height: 1.5;
+
+	-moz-tab-size: 4;
+	-o-tab-size: 4;
+	tab-size: 4;
+
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+}
+
+pre[class*="language-"]::-moz-selection, pre[class*="language-"] ::-moz-selection,
+code[class*="language-"]::-moz-selection, code[class*="language-"] ::-moz-selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+pre[class*="language-"]::selection, pre[class*="language-"] ::selection,
+code[class*="language-"]::selection, code[class*="language-"] ::selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+@media print {
+	code[class*="language-"],
+	pre[class*="language-"] {
+		text-shadow: none;
+	}
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+	padding: 1em;
+	margin: .5em 0;
+	overflow: auto;
+}
+
+:not(pre) > code[class*="language-"],
+pre[class*="language-"] {
+	background: #f5f2f0;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+	padding: .1em;
+	border-radius: .3em;
+	white-space: normal;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: slategray;
+}
+
+.token.punctuation {
+	color: #999;
+}
+
+.namespace {
+	opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+	color: #905;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+	color: #690;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+	color: #9a6e3a;
+	background: hsla(0, 0%, 100%, .5);
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+	color: #07a;
+}
+
+.token.function,
+.token.class-name {
+	color: #DD4A68;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+	color: #e90;
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+.token.italic {
+	font-style: italic;
+}
+
+.token.entity {
+	cursor: help;
+}
+
+  </style>
+  <style>
+  
+  </style>
+  <style>
+    .markdown-body {
+      box-sizing: border-box;
+      min-width: 200px;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 45px;
+    }
+    .markdown-body table {
+      display: table;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body li > [type=checkbox] {
+      margin: 0 0 0 -1.3em;
+    }
+    .markdown-body input[type="checkbox"] ~ p {
+      margin-top: 0;
+      display: inline-block;
+    }
+    @media (max-width: 767px) {
+      .markdown-body {
+        padding: 15px;
+      }
+    }
+  </style>
+  <style></style>
+</head>
+<body>
+  <article class="markdown-body">
+  <h1 class="atx" id="开源、许可证与法律效力写给物理老师看的说明">开源、许可证与法律效力——写给物理老师看的说明</h1>
+<blockquote>
+<p>您做了一个物理动画，希望放到这个仓库里供同行使用。别人自然会问：能不能用于课堂？能不能修改？是否需要付费？是否需要署名？</p>
+<p>这些问题，靠「许可证」一次性回答清楚。本文讲明白四件事：<strong>版权、开源、许可证类型、法律效力</strong>。</p>
+</blockquote>
+<hr>
+<h2 class="atx" id="一、版权：一切的前提">一、版权：一切的前提</h2>
+<h3 class="atx" id="1-作品完成，版权自动产生">1. 作品完成，版权自动产生</h3>
+<p>在中国以及绝大多数国家，<strong>作品一经完成，著作权自动产生</strong>，不需要登记，也不需要发表或盖章。</p>
+<p>您编写的 HTML、绘制的图、录制的音频，从保存那一刻起，版权即归您所有。</p>
+<h3 class="atx" id="2-默认状态是「保留所有权利」">2. 默认状态是「保留所有权利」</h3>
+<p>如果没有任何声明，法律默认：<strong>他人不得复制、修改、再发布。</strong></p>
+<p>这并非作者苛刻，而是法律的默认设置。问题在于：使用者不知道您是否允许，往往就不敢使用。</p>
+<h3 class="atx" id="3-版权包含哪些权利">3. 版权包含哪些权利</h3>
+<ul>
+<li><strong>署名权</strong>：标明作者身份；</li>
+<li><strong>复制权</strong>：复制作品；</li>
+<li><strong>发行权</strong>：向他人提供原件或复制件；</li>
+<li><strong>修改权 / 改编权</strong>：修改作品或创作衍生作品；</li>
+<li><strong>信息网络传播权</strong>：通过网络提供作品，供他人浏览、下载。</li>
+</ul>
+<p>许可证的作用，就是您把其中一部分权利<strong>有条件地</strong>授予他人。</p>
+<hr>
+<h2 class="atx" id="二、什么是许可证">二、什么是许可证</h2>
+<h3 class="atx" id="1-定义">1. 定义</h3>
+<p><strong>许可证（License）是版权人向公众作出的授权声明：在满足特定条件的前提下，允许使用其作品。</strong></p>
+<p>它不是转让版权，也不是放弃版权，而是<strong>授权</strong>。</p>
+<h3 class="atx" id="2-一个类比">2. 一个类比</h3>
+<p>您把自制的教具借给同事，口头说「可以用，但请注明是我做的」——这是口头许可。</p>
+<p>如果您把教具放在器材室，贴一张说明：「欢迎使用，可自行改装，请注明制作者」——这张说明就相当于许可证。</p>
+<p>LICENSE 文件，就是放在课件旁边的那张说明。</p>
+<h3 class="atx" id="3-许可证附带条件">3. 许可证附带条件</h3>
+<p>常见条件包括：</p>
+<ul>
+<li><strong>署名（BY）</strong>：使用时注明原作者；</li>
+<li><strong>相同方式共享（SA）</strong>：修改后发布，须采用同样的许可证；</li>
+<li><strong>非商业（NC）</strong>：不得用于商业目的；</li>
+<li><strong>禁止演绎（ND）</strong>：不得修改。</li>
+</ul>
+<p><strong>条件不是建议，而是授权的前提。</strong> 违反条件，授权即失效——这一点在第五节详细说明。</p>
+<h3 class="atx" id="4-许可证不改变版权归属">4. 许可证不改变版权归属</h3>
+<p>作者仍然是著作权人。许可证只是承诺：符合条件的使用者，无需再单独取得授权。</p>
+<hr>
+<h2 class="atx" id="三、什么是「开源」">三、什么是「开源」</h2>
+<h3 class="atx" id="1-起源与含义">1. 起源与含义</h3>
+<p>「开源」（Open Source）最初用于软件，指<strong>源代码公开，并允许任何人使用、研究、修改和再分发</strong>。</p>
+<p>自由软件基金会将其概括为四项自由：</p>
+<ol>
+<li>为任何目的运行程序；</li>
+<li>研究程序的工作方式，并按需修改；</li>
+<li>再分发副本；</li>
+<li>改进程序，并向公众发布改进版本。</li>
+</ol>
+<h3 class="atx" id="2-开源不等于免费">2. 开源不等于免费</h3>
+<p>这是最常见的误解。</p>
+<blockquote>
+<p>Free as in freedom, not free as in beer.
+（自由，而非免费。）</p>
+</blockquote>
+<p>开源强调的是<strong>使用与修改的自由</strong>，与是否收费无关。开源软件完全可以收费，也可以用于商业项目。</p>
+<h3 class="atx" id="3-开源不限于软件">3. 开源不限于软件</h3>
+<p>课件属于内容作品（文字、图片、动画、音视频），对应的开放许可主要是 <strong>Creative Commons（CC）</strong> 系列。</p>
+<p>因此本仓库同时涉及两类许可：</p>
+<ul>
+<li><strong>代码部分</strong>（HTML / JavaScript）→ 常用 MIT 等软件许可证；</li>
+<li><strong>内容部分</strong>（图片、音频、动画素材）→ 常用 CC BY-SA 4.0 等内容许可证。</li>
+</ul>
+<h3 class="atx" id="4-开源的判定标准">4. 开源的判定标准</h3>
+<p>一个作品要被称为「开源」，至少应满足：</p>
+<ul>
+<li>允许免费再分发；</li>
+<li>允许修改；</li>
+<li>不歧视使用领域（包括商业使用）；</li>
+<li>公开许可证文本。</li>
+</ul>
+<p>仅公开源代码、但不允许修改或不允许商用的，属于「源码可见」，不属于开源。</p>
+<hr>
+<h2 class="atx" id="四、许可证的类型">四、许可证的类型</h2>
+<h3 class="atx" id="1-宽松型（permissive）">1. 宽松型（Permissive）</h3>
+<p>代表：<strong>MIT、BSD、Apache-2.0</strong></p>
+<p>特点：允许使用、修改、再发布，允许闭源，<strong>但必须保留版权声明与许可证文本</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>许可证</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>MIT</strong></td>
+<td>条款最短、最宽松，使用最广，适合大多数课件代码</td>
+</tr>
+<tr>
+<td><strong>BSD-2-Clause / BSD-3-Clause</strong></td>
+<td>与 MIT 接近；3-Clause 额外禁止用作者名义背书</td>
+</tr>
+<tr>
+<td><strong>Apache-2.0</strong></td>
+<td>含明确的<strong>专利授权</strong>条款，适合涉及专利风险的项目；与 GPL-3.0 兼容，与 GPL-2.0 不兼容</td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="2-传染型--著佐权（copyleft）">2. 传染型 / 著佐权（Copyleft）</h3>
+<p>代表：<strong>GPL 系列、MPL-2.0、CC BY-SA 4.0</strong></p>
+<p>特点：允许使用、修改、商用，但<strong>衍生作品须采用相同许可证</strong>，部分许可证还要求提供源代码。</p>
+<table>
+<thead>
+<tr>
+<th>许可证</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>GPL-2.0</strong></td>
+<td>分发时须提供源代码；衍生作品须为 GPL-2.0；与 Apache-2.0 不兼容</td>
+</tr>
+<tr>
+<td><strong>GPL-3.0</strong></td>
+<td>在 GPL-2.0 基础上增加专利授权、反规避条款；与 Apache-2.0 兼容</td>
+</tr>
+<tr>
+<td><strong>LGPL-2.1 / 3.0</strong></td>
+<td>弱传染：以动态链接方式使用库时，主程序可以不 adopt 同许可证；适合基础库</td>
+</tr>
+<tr>
+<td><strong>AGPL-3.0</strong></td>
+<td>强传染：通过网络提供服务也视为分发，须提供源代码；适合 Web 服务类项目</td>
+</tr>
+<tr>
+<td><strong>MPL-2.0</strong></td>
+<td>文件级传染：修改过的文件须保持 MPL，其他文件可以闭源</td>
+</tr>
+<tr>
+<td><strong>CC BY-SA 4.0</strong></td>
+<td>内容领域的「相同方式共享」，衍生作品须采用同一许可</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>GPL 的适用场景</strong>：如果您希望「谁改了我的课件，谁就必须同样开源」，可以选 GPL。但要注意：学校把课件放到校内平台供学生使用，是否属于「分发」，需要结合具体情形判断，稳妥做法是随课件附上源代码和许可证。</p>
+</blockquote>
+<h3 class="atx" id="3-内容许可：creative-commons-家族">3. 内容许可：Creative Commons 家族</h3>
+<p>CC 许可证由四个要素组合而成：</p>
+<ul>
+<li><strong>BY（署名）</strong>：必须注明作者；</li>
+<li><strong>SA（相同方式共享）</strong>：衍生作品须采用相同许可；</li>
+<li><strong>NC（非商业）</strong>：不得用于商业目的；</li>
+<li><strong>ND（禁止演绎）</strong>：不得修改。</li>
+</ul>
+<p>常见组合：</p>
+<table>
+<thead>
+<tr>
+<th>许可证</th>
+<th>可商用</th>
+<th>可修改</th>
+<th>衍生作品许可</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>CC BY 4.0</strong></td>
+<td>✅</td>
+<td>✅</td>
+<td>不限</td>
+<td>最宽松的 CC 许可</td>
+</tr>
+<tr>
+<td><strong>CC BY-SA 4.0</strong></td>
+<td>✅</td>
+<td>✅</td>
+<td>必须同一许可</td>
+<td>内容领域的「开源」</td>
+</tr>
+<tr>
+<td><strong>CC BY-NC 4.0</strong></td>
+<td>❌</td>
+<td>✅</td>
+<td>不限</td>
+<td>不属于开源许可</td>
+</tr>
+<tr>
+<td><strong>CC BY-ND 4.0</strong></td>
+<td>✅</td>
+<td>❌</td>
+<td>不允许演绎</td>
+<td>不属于开源许可</td>
+</tr>
+<tr>
+<td><strong>CC BY-NC-SA 4.0</strong></td>
+<td>❌</td>
+<td>✅</td>
+<td>必须同一许可</td>
+<td>限制较多</td>
+</tr>
+<tr>
+<td><strong>CC BY-NC-ND 4.0</strong></td>
+<td>❌</td>
+<td>❌</td>
+<td>不允许演绎</td>
+<td>限制最多</td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="4-公共领域--放弃权利型">4. 公共领域 / 放弃权利型</h3>
+<table>
+<thead>
+<tr>
+<th>许可证</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>CC0 1.0</strong></td>
+<td>放弃大部分权利，不要求署名，可自由使用</td>
+</tr>
+<tr>
+<td><strong>Unlicense</strong></td>
+<td>类似公共领域，常用于小型代码</td>
+</tr>
+</tbody></table>
+<h3 class="atx" id="5-专有许可--商业许可">5. 专有许可 / 商业许可</h3>
+<p>「保留所有权利」，或通过单独合同授权。学校采购的正版课件多属此类。</p>
+<h3 class="atx" id="6-许可证兼容性（重要）">6. 许可证兼容性（重要）</h3>
+<p>不同许可证之间并非都能混用：</p>
+<ul>
+<li><strong>MIT / BSD / Apache-2.0 的代码可以并入 GPL 项目</strong>（宽松 → 传染，方向可行）；</li>
+<li><strong>GPL 代码不能直接改成 MIT 发布</strong>（传染 → 宽松，方向不可行）；</li>
+<li><strong>Apache-2.0 与 GPL-2.0 不兼容</strong>，与 GPL-3.0 兼容；</li>
+<li><strong>CC BY-SA 4.0 与 GPL 系列官方不兼容</strong>，混用需谨慎；</li>
+<li><strong>CC BY-NC / ND 不属于开源许可</strong>，不宜与开源代码混在一个项目中。</li>
+</ul>
+<p>如果课件同时包含代码和素材，建议分别标注：</p>
+<pre><code class="fenced-code-block language-text">- 代码：MIT
+- 素材（图片、音频）：CC BY-SA 4.0
+</code></pre>
+<hr>
+<h2 class="atx" id="五、法律效力">五、法律效力</h2>
+<h3 class="atx" id="1-在中国法下的性质">1. 在中国法下的性质</h3>
+<p>许可证通常被认定为<strong>著作权许可使用合同</strong>，或版权人作出的单方授权声明。</p>
+<ul>
+<li>不要求纸质签字，<strong>电子形式、网页展示、仓库中的 LICENSE 文件均有效</strong>；</li>
+<li>使用者使用作品，即视为接受许可证条件；</li>
+<li>受《著作权法》《民法典》合同编保护。</li>
+</ul>
+<h3 class="atx" id="2-违反许可证的后果">2. 违反许可证的后果</h3>
+<p>许可证的条件是授权的前提。违反条件，授权失效，使用行为即构成<strong>未经许可的使用</strong>。</p>
+<p>例如：</p>
+<ul>
+<li>使用 MIT 作品但删除作者署名；</li>
+<li>将 GPL 代码修改后闭源发布；</li>
+<li>将 CC BY-SA 作品修改后改用 MIT 发布。</li>
+</ul>
+<p>可能的后果：</p>
+<ul>
+<li>停止使用、下架、删除；</li>
+<li>赔偿损失（按实际损失、侵权获利或法定赔偿计算）；</li>
+<li>赔礼道歉、消除影响；</li>
+<li>平台投诉，导致仓库或网站被封禁。</li>
+</ul>
+<h3 class="atx" id="3-司法实践">3. 司法实践</h3>
+<p>国内外已有多起法院认可开源许可证效力的案件：<strong>违反许可证条件的使用，被认定为著作权侵权。</strong></p>
+<p>中国法院在若干案件中确认了 GPL 等开源许可的合同约束力，并支持了权利人要求停止侵权、赔偿损失的请求。</p>
+<blockquote>
+<p>具体裁判结果因案件事实而异，此处仅说明「许可证具有法律约束力」这一结论。</p>
+</blockquote>
+<h3 class="atx" id="4-免责条款的效力">4. 免责条款的效力</h3>
+<p>开源许可证普遍包含 <strong>AS IS</strong>（按现状提供、不提供担保）条款：</p>
+<ul>
+<li>作者不保证作品无错误，不承担使用后果；</li>
+<li>此类条款通常有效，可降低作者风险；</li>
+<li>但不能免除故意或重大过失责任，也不能违反法律强制性规定。</li>
+</ul>
+<p>对使用者而言：使用他人课件开展教学，教学责任由使用者承担，原作者一般不承担（除非存在故意或重大过失）。</p>
+<h3 class="atx" id="5-授权能否撤回">5. 授权能否撤回</h3>
+<ul>
+<li><strong>已经按某一许可证发布的版本，授权不可撤销</strong>：已获得授权的人可以继续按原条件使用；</li>
+<li>作者可以停止发布新版本，或对新版本改用其他许可证；</li>
+<li>但不能要求已获授权的人交回权利。</li>
+</ul>
+<p>因此，<strong>发布前应确定许可证，发布后不宜反复变更</strong>。</p>
+<h3 class="atx" id="6-许可证不覆盖的内容">6. 许可证不覆盖的内容</h3>
+<p>许可证只涉及<strong>著作权</strong>，以下内容不在其范围内：</p>
+<ul>
+<li><strong>商标</strong>：不得因开源而使用作者的项目名、标识；</li>
+<li><strong>专利</strong>：MIT 不含专利授权，Apache-2.0 含专利授权；</li>
+<li><strong>肖像权、隐私权</strong>：课件中出现真人照片、学生画面，需本人同意；</li>
+<li><strong>第三方素材</strong>：教材插图、商业图片、字体的版权不在作者手中，作者无权授权；</li>
+<li><strong>数据库权利、商业秘密</strong>等其他权利。</li>
+</ul>
+<p>这也是本仓库不接受教材插图和来源不明素材的原因——作者本人也没有权利授权这些内容。</p>
+<h3 class="atx" id="7-如何证明作品归属">7. 如何证明作品归属</h3>
+<ul>
+<li>保留原始文件、设计稿与提交记录（Git 历史自带时间戳）；</li>
+<li>重要作品可进行著作权登记（非必需，但诉讼时是有力证据）；</li>
+<li>公开发布记录、Issue / PR 讨论也可作为佐证。</li>
+</ul>
+<hr>
+<h2 class="atx" id="六、如何选择">六、如何选择</h2>
+<ol>
+<li><p><strong>主要提供代码还是素材？</strong></p>
+<ul>
+<li>代码为主 → <strong>MIT</strong></li>
+<li>图片、音频、动画素材为主 → <strong>CC BY-SA 4.0</strong></li>
+</ul>
+</li>
+<li><p><strong>是否希望衍生作品同样开放？</strong></p>
+<ul>
+<li>希望 → <strong>CC BY-SA 4.0</strong> 或 <strong>GPL</strong></li>
+<li>无所谓 → <strong>MIT</strong></li>
+</ul>
+</li>
+<li><p><strong>是否介意商业使用？</strong></p>
+<ul>
+<li>介意 → 标准开源许可均不禁止商业使用；带 NC 的许可会阻碍学校采购，<strong>不建议</strong>。</li>
+<li>不介意 → MIT、CC BY-SA 4.0 均可。</li>
+</ul>
+</li>
+</ol>
+<p>如无特殊要求，选择 <strong>MIT</strong> 最为稳妥：条款简单、学校接受度高、法律风险低。</p>
+<hr>
+<h2 class="atx" id="七、具体如何放置">七、具体如何放置</h2>
+<h3 class="atx" id="第-1-步：放置-license-文件">第 1 步：放置 LICENSE 文件</h3>
+<pre><code class="fenced-code-block">junior_high/optics/convex_lens/convex_lens_show(San_Zhang)/
+├─ index.html
+├─ README.md
+├─ LICENSE        ← 许可证全文
+└─ assets/
+</code></pre>
+<p>模板见 <a href="../CONTRIBUTING.md">CONTRIBUTING 第 5 节</a>：5.1 为 MIT 全文，5.2 为 CC BY-SA 4.0 全文。复制后修改两处：</p>
+<ul>
+<li>年份 → 当前年份；</li>
+<li>作者名 → 您的姓名。</li>
+</ul>
+<h3 class="atx" id="第-2-步：readme-中写明版权说明">第 2 步：README 中写明版权说明</h3>
+<pre><code class="fenced-code-block language-text">- 版权说明：Copyright (c) 2026 张三。本课件采用 MIT 许可证，详见同目录 LICENSE 文件。
+</code></pre>
+<p>README 与 LICENSE 中的许可证必须一致。</p>
+<h3 class="atx" id="第-3-步：自检">第 3 步：自检</h3>
+<ul>
+<li class="task-list-item"><input disabled="" type="checkbox"> 存在 <code>LICENSE</code> 文件</li>
+<li class="task-list-item"><input disabled="" type="checkbox"> 已修改年份和作者名</li>
+<li class="task-list-item"><input disabled="" type="checkbox"> README 中有版权说明</li>
+<li class="task-list-item"><input disabled="" type="checkbox"> 两处许可证类型一致</li>
+</ul>
+<hr>
+<h2 class="atx" id="八、常见误解">八、常见误解</h2>
+<h3 class="atx" id="1-放了许可证，版权就转移了？">1. 放了许可证，版权就转移了？</h3>
+<p>不是。版权始终归作者所有，许可证只是有条件授权。</p>
+<h3 class="atx" id="2-开源等于免费？">2. 开源等于免费？</h3>
+<p>不是。开源强调的是使用与修改的自由，不代表不能收费。</p>
+<h3 class="atx" id="3-他人能否拿我的课件营利？">3. 他人能否拿我的课件营利？</h3>
+<p>MIT 与 CC BY-SA 4.0 均允许商业使用。这看似不利，但正是学校愿意采用的原因——采购流程不会因「禁止商用」而受阻。</p>
+<h3 class="atx" id="4-课堂使用需要许可证吗？">4. 课堂使用需要许可证吗？</h3>
+<p>需要。课堂放映属于使用作品；学校将资源放到校内平台或统一采购时，会核查许可证。有 LICENSE 文件，流程才顺畅。</p>
+<h3 class="atx" id="5-能否使用教材插图？">5. 能否使用教材插图？</h3>
+<p>不能。教材插图版权属于出版社，作者无权授权。请改用自绘图、明确可用的免费素材，或不用图。</p>
+<h3 class="atx" id="6-ai-生成内容的版权归谁？">6. AI 生成内容的版权归谁？</h3>
+<p>各国规定不一致。稳妥做法：</p>
+<ul>
+<li>README 注明哪些部分使用了 AI 辅助；</li>
+<li>公式、方向、单位、文案由作者逐项核对；</li>
+<li>不将 AI 生成的、来源可疑的内容视为原创素材。</li>
+</ul>
+<h3 class="atx" id="7-没有-license-会怎样？">7. 没有 LICENSE 会怎样？</h3>
+<p>默认「保留所有权利」，他人不敢使用，学校也难以收录。</p>
+<h3 class="atx" id="8-以后能否更改许可证？">8. 以后能否更改许可证？</h3>
+<p>可以，但仅对新版本有效；已按旧许可证获得的授权不能撤回。</p>
+<h3 class="atx" id="9-学生作品能否收录？">9. 学生作品能否收录？</h3>
+<p>可以，但需学生本人（未成年人需监护人）同意，并署名。</p>
+<h3 class="atx" id="10-许可证文本能否自行改写？">10. 许可证文本能否自行改写？</h3>
+<p>不能。许可证是具有法律效力的标准文本，<strong>请勿改写条款</strong>，只修改年份和作者名。</p>
+<h3 class="atx" id="11-gpl-课件能否放进这个仓库？">11. GPL 课件能否放进这个仓库？</h3>
+<p>可以，只要符合 GPL 的要求（随附许可证、提供源代码、衍生作品保持 GPL）。但本仓库更推荐 MIT 或 CC BY-SA 4.0，因为条款更简单，学校使用门槛更低。</p>
+<hr>
+<h2 class="atx" id="九、本仓库的要求">九、本仓库的要求</h2>
+<ul>
+<li>每个课件目录必须有 <code>LICENSE</code>；</li>
+<li>推荐 <strong>MIT</strong> 或 <strong>CC BY-SA 4.0</strong>；</li>
+<li>README 与 LICENSE 的许可声明必须一致；</li>
+<li>不接受：来源不明素材、教材插图、商业课件、反编译自 Flash 的内容；</li>
+<li>仓库自身的索引、脚本、文档使用 MIT，见根目录 <a href="../LICENSE">LICENSE</a>。</li>
+</ul>
+<hr>
+<h2 class="atx" id="十、说明">十、说明</h2>
+<p>许可证不仅是给律师看的，也是给<strong>下一位想使用您课件的老师</strong>看的，同时也在保护您自己。</p>
+<p>写明许可，他人才能放心使用；不写明，再好的课件也难以传播。</p>
+<blockquote>
+<p>本文为面向教师的通俗说明，不构成法律意见。涉及具体纠纷，请咨询专业律师。</p>
+</blockquote>
+
+  </article>
+</body>
+</html>
